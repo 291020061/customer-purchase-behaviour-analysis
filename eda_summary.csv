@@ -1,0 +1,9 @@
+Metric,Value
+total_records,228534.0
+total_customers,36003.0
+total_views,97417.0
+total_cart_events,89977.0
+total_purchase_events,12732.0
+repeat_purchase_customers,1349.0
+average_price,8.580455730875931
+peak_activity_hour_utc,11.0
